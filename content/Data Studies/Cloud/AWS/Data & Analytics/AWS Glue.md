@@ -1,21 +1,18 @@
 ---
-created: 2026-06-01
-modified: 2026-09-07
+id: AWS Glue
+aliases: []
+tags: []
 area: Nube
-tipo_nota: captura_rapida
-status: 🌿 Creciendo
-nivel-comprension: 💡
-proxima-revision: 2026-09-21
-ultima-revision: 2026-09-07
-veces-revisado: 1
+created: "2026-06-01"
+innerlevel_card_id: obsidian-area-nube-2026-11-30
+innerlevel_last_sync: "2026-11-30"
+modified: "2026-12-01"
+nivel-comprension: dominado
+prioridad: media
+proxima-revision: "2027-02-09"
+status: maduro
 tiempo-repaso: 5min
-cards-deck: Nube
-tiempo-estimado: 10min
-resultado-repaso: ""
-intervalo-dias: 7
-prioridad: "media"
-innerlevel_card_id: "obsidian-area-nube-2026-11-30"
-innerlevel_last_sync: 2026-11-30
+tipo_nota: captura_rapida
 ---
 
 # AWS Glue
@@ -58,23 +55,23 @@ Un Crawler descubre archivos en S3 y registra sus metadatos en el Data Catalog. 
 
 ## 🎴 Flashcards
 
-¿Qué es AWS Glue?::Es un servicio administrado de ETL que extrae, transforma y carga datos para prepararlos para análisis. #aws #glue #etl #card 
+¿Qué es AWS Glue?::Es un servicio administrado de ETL que extrae, transforma y carga datos para prepararlos para análisis. #aws #glue #etl #card
 
-¿Qué problema resuelve AWS Glue?::Facilita preparar y mover datos entre fuentes y destinos sin tener que gestionar toda la infraestructura de los procesos ETL. #aws #glue #dataengineering #card 
+¿Qué problema resuelve AWS Glue?::Facilita preparar y mover datos entre fuentes y destinos sin tener que gestionar toda la infraestructura de los procesos ETL. #aws #glue #dataengineering #card
 
-¿Para qué sirve AWS Glue Data Catalog?::Para almacenar metadatos sobre las fuentes de datos, como su ubicación, esquemas, tipos de datos y definiciones de tablas. #aws #glue #datacatalog #card 
+¿Para qué sirve AWS Glue Data Catalog?::Para almacenar metadatos sobre las fuentes de datos, como su ubicación, esquemas, tipos de datos y definiciones de tablas. #aws #glue #datacatalog #card
 
-¿Qué hace un AWS Glue Crawler?::Escanea automáticamente las fuentes de datos y utiliza lo que descubre para rellenar o actualizar el Data Catalog. #aws #glue #crawler #card 
+¿Qué hace un AWS Glue Crawler?::Escanea automáticamente las fuentes de datos y utiliza lo que descubre para rellenar o actualizar el Data Catalog. #aws #glue #crawler #card
 
-¿Cuándo usarías un Glue Crawler?::Cuando recibes archivos o tablas nuevas y quieres descubrir su esquema automáticamente en lugar de registrarlo de forma manual. #aws #glue #etl #card 
+¿Cuándo usarías un Glue Crawler?::Cuando recibes archivos o tablas nuevas y quieres descubrir su esquema automáticamente en lugar de registrarlo de forma manual. #aws #glue #etl #card
 
-¿Qué es AWS Glue Data Quality?::Es una herramienta que permite definir y ejecutar reglas para evaluar la calidad de los datos registrados en el AWS Data Catalog. #aws #glue #dataquality #card 
+¿Qué es AWS Glue Data Quality?::Es una herramienta que permite definir y ejecutar reglas para evaluar la calidad de los datos registrados en el AWS Data Catalog. #aws #glue #dataquality #card
 
-¿Qué ventaja ofrece Glue Data Quality a usuarios que no programan?::Permite implementar reglas de calidad mediante una interfaz no-code. #aws #glue #dataquality #card 
+¿Qué ventaja ofrece Glue Data Quality a usuarios que no programan?::Permite implementar reglas de calidad mediante una interfaz no-code. #aws #glue #dataquality #card
 
-¿Cómo detecta anomalías AWS Glue Data Quality?::Utiliza machine learning, además de reglas de calidad, para identificar comportamientos o valores anómalos en los datos. #aws #glue #machinelearning #card 
+¿Cómo detecta anomalías AWS Glue Data Quality?::Utiliza machine learning, además de reglas de calidad, para identificar comportamientos o valores anómalos en los datos. #aws #glue #machinelearning #card
 
-¿Cuál sería un flujo real usando AWS Glue?::Un Crawler descubre archivos en S3, registra sus metadatos en Data Catalog, un proceso ETL los transforma y Data Quality valida el resultado antes del análisis. #aws #glue #dataengineering #card 
+¿Cuál sería un flujo real usando AWS Glue?::Un Crawler descubre archivos en S3, registra sus metadatos en Data Catalog, un proceso ETL los transforma y Data Quality valida el resultado antes del análisis. #aws #glue #dataengineering #card
 
 ---
 
@@ -101,7 +98,7 @@ Un Crawler descubre archivos en S3 y registra sus metadatos en el Data Catalog. 
 - [x] Crear flashcards si es necesario
 - [ ] Hacer ejercicios relacionados
 - [x] Conectar con otras notas ([[]])
-- [ ] Actualizar nivel de comprensión
+- [x] Actualizar nivel de comprensión ✅ 2026-12-01
 - [ ] Mover a vault definitivo / Cambiar status a 🌿
 
 ---
@@ -115,17 +112,17 @@ AWS Glue centraliza el descubrimiento, la preparación y la validación de datos
 ## 📋 Metadata resumen
 
 | Campo | Valor |
-|-------|-------|
+| ------- | ------- |
 | Capturado | 2026-06-01 |
 | Área/Tema | Nube |
 | Estado | 🌱 |
 | Prioridad | Certificación |
 | Revisión | 2026-06-04 |
-| Nivel de comprensión |  |
+| Nivel de comprensión | |
 
 ---
 
-#pendiente-procesar #captura-rapida
+# pendiente-procesar #captura-rapida
 
 ---
 
@@ -136,7 +133,6 @@ Define las tareas que te ayudarán a subir tu `nivel-comprension` en la próxima
 - [ ] Tarea para aclarar una duda de concepto. Usa #mejora-concepto
 - [ ] Tarea para implementar un ejercicio práctico. Usa #mejora-practica
 - [ ] Tarea para crear una analogía o diagrama. Usa #mejora-analogia
-
 
 ## 🧪 Aplicación
 

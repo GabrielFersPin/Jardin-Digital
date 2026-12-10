@@ -8,8 +8,8 @@ nivel-comprension: bien
 proxima-revision: 2026-12-03
 tiempo-repaso: 10min
 prioridad: media
-innerlevel_card_id: obsidian-area-big-data-2026-10-29
-innerlevel_last_sync: 2026-10-29
+innerlevel_card_id: "obsidian-area-big-data-2026-12-10"
+innerlevel_last_sync: 2026-12-10
 ---
 
 # PySpark - Lectura y escritura de datos

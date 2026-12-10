@@ -13,6 +13,8 @@ tiempo-estimado: 30m
 resultado-repaso: correcto
 intervalo-dias: 65
 prioridad: media
+innerlevel_card_id: "obsidian-area-cloud-2026-12-10"
+innerlevel_last_sync: 2026-12-10
 ---
 
 # Amazon RDS

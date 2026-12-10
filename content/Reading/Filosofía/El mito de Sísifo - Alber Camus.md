@@ -1,3 +1,9 @@
+---
+id: El mito de Sísifo - Alber Camus
+aliases: []
+tags: []
+---
+
 # El mito de Sísifo - Albert Camus
 
 **Fecha:** 2025-08-03
@@ -54,12 +60,6 @@ Camus ha cerrado las escapatorias tradicionales:
 ---
 
 ### Conexiones potenciales
-
-* [[Lucidez camusiana]]
-
-* [[El absurdo como condición humana]]
-* [[Responsabilidad existencial]]
-* [[Crítica a ideologías totalizantes]]
 
 ## Síntesis General
 >

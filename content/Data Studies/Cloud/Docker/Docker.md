@@ -15,8 +15,8 @@ proxima-revision: 2026-12-09
 resultado-repaso: correcto
 intervalo-dias: 70
 prioridad: media
-innerlevel_card_id: obsidian-data-studies-cloud-docker-docker-md-2026-09-21
-innerlevel_last_sync: 2026-09-21
+innerlevel_card_id: "obsidian-area-infraestructura-2026-12-10"
+innerlevel_last_sync: 2026-12-10
 ---
 # 🐳 DOCKER
 

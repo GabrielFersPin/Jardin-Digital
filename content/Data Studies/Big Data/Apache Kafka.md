@@ -14,6 +14,8 @@ intervalo-dias: 7
 prioridad: media
 cards-deck: Big Data
 tags: [big-data, kafka, streaming]
+innerlevel_card_id: "obsidian-area-big-data-2026-12-10"
+innerlevel_last_sync: 2026-12-10
 ---
 
 # Apache Kafka
