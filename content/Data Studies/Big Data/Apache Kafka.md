@@ -1,20 +1,18 @@
 ---
 created: 2026-11-30
-modified: 2026-11-30
+modified: 2026-12-10
 area: Big Data
 tipo_nota: tecnica
-status: 🌱 Semilla
-nivel-comprension: ""
-proxima-revision: 2026-12-07
-ultima-revision: ""
-veces-revisado: 0
-tiempo-repaso: ""
-resultado-repaso: ""
-intervalo-dias: 7
+status: creciendo
+nivel-comprension: bien
+proxima-revision: 2027-01-09
+tiempo-repaso: 15min
 prioridad: media
-cards-deck: Big Data
-tags: [big-data, kafka, streaming]
-innerlevel_card_id: "obsidian-area-big-data-2026-12-10"
+tags:
+  - big-data
+  - kafka
+  - streaming
+innerlevel_card_id: obsidian-area-big-data-2026-12-10
 innerlevel_last_sync: 2026-12-10
 ---
 

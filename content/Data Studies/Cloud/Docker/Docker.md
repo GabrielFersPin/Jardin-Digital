@@ -1,21 +1,15 @@
 ---
 area: Infraestructura
-cards-deck: Nube::Docker
 created: 2025-11-20
-modified: 2026-09-30
-nivel-comprension: 💡
+modified: 2026-12-10
+nivel-comprension: dominado
 dias-para-revision: 25
-status: 🌿 Creciendo
+status: maduro
 tiempo-repaso: 5min
 tipo_nota: tecnica
-ultima-revision: 2026-09-30
-veces-revisado: 4
-tiempo-estimado: 20min
-proxima-revision: 2026-12-09
-resultado-repaso: correcto
-intervalo-dias: 70
+proxima-revision: 2027-03-10
 prioridad: media
-innerlevel_card_id: "obsidian-area-infraestructura-2026-12-10"
+innerlevel_card_id: obsidian-area-infraestructura-2026-12-10
 innerlevel_last_sync: 2026-12-10
 ---
 # 🐳 DOCKER

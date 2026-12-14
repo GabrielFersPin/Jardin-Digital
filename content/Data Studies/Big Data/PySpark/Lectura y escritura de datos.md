@@ -1,14 +1,14 @@
 ---
 created: 2025-27-11
-modified: 2026-11-03
+modified: 2026-12-10
 area: Big Data
 tipo_nota: tecnica
 status: creciendo
 nivel-comprension: bien
-proxima-revision: 2026-12-03
+proxima-revision: 2027-01-09
 tiempo-repaso: 10min
 prioridad: media
-innerlevel_card_id: "obsidian-area-big-data-2026-12-10"
+innerlevel_card_id: obsidian-area-big-data-2026-12-10
 innerlevel_last_sync: 2026-12-10
 ---
 

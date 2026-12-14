@@ -1,19 +1,14 @@
 ---
 created: 2026-08-20
-modified: 2026-09-29
+modified: 2026-12-10
 area: Cloud
 tipo_nota: captura_rapida
-status: 🌿 Creciendo
-nivel-comprension: 💡
-proxima-revision: 2026-12-03
-ultima-revision: 2026-09-29
-veces-revisado: 2
+status: creciendo
+nivel-comprension: bien
+proxima-revision: 2027-02-18
 tiempo-repaso: 5min
-tiempo-estimado: 30m
-resultado-repaso: correcto
-intervalo-dias: 65
 prioridad: media
-innerlevel_card_id: "obsidian-area-cloud-2026-12-10"
+innerlevel_card_id: obsidian-area-cloud-2026-12-10
 innerlevel_last_sync: 2026-12-10
 ---
 
