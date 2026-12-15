@@ -1,6 +1,6 @@
 ---
 created: 2026-05-20 11:25
-modified: 2026-11-30
+modified: 2026-12-15
 area: Machine Learning
 tipo_nota: captura_rapida
 status: creciendo
@@ -10,7 +10,7 @@ tiempo-repaso: 20min
 tags:
   - captura_rapida
   - 2026-05-20
-proxima-revision: 2026-12-14
+proxima-revision: 2027-01-14
 prioridad: media
 innerlevel_card_id: obsidian-area-machine-learning-2026-11-30
 innerlevel_last_sync: 2026-11-30

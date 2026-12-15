@@ -1,12 +1,12 @@
 ---
 area: AWS / Redes
 tipo_nota: captura_rapida
-status: creciendo
-nivel-comprension: bien
-proxima-revision: 2026-12-14
+status: maduro
+nivel-comprension: dominado
+proxima-revision: 2027-01-24
 tiempo-repaso: 5min
 created: 2026-10-13
-modified: 2026-11-30
+modified: 2026-12-15
 innerlevel_card_id: obsidian-area-aws-redes-2026-11-30
 innerlevel_last_sync: 2026-11-30
 ---
